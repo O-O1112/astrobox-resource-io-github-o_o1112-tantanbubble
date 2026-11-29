@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/3_RedmiWatch4-5__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -41,10 +45,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/3_RedmiWatch4-5__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -60,10 +68,14 @@
       ]
     },
     "xmrw6": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/3_RedmiWatch4-5__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -79,10 +91,14 @@
       ]
     },
     "xmb10": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/2_Band9-10-11__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -98,10 +114,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/2_Band9-10-11__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -117,10 +137,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/1_Band9Pro-10Pro-8Pro__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -136,10 +160,14 @@
       ]
     },
     "xmb11": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/2_Band9-10-11__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -155,10 +183,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/2_Band9-10-11__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -174,10 +206,14 @@
       ]
     },
     "xmb9": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/2_Band9-10-11__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -193,10 +229,14 @@
       ]
     },
     "xmb9p": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/1_Band9Pro-10Pro-8Pro__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -220,10 +260,14 @@
       ]
     },
     "xmws3": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/4_WatchS3-S4__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -239,10 +283,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/4_WatchS3-S4__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -258,10 +306,14 @@
       ]
     },
     "xmws441": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/4_WatchS3-S4__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -277,10 +329,14 @@
       ]
     },
     "xmws4": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/4_WatchS3-S4__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -296,10 +352,14 @@
       ]
     },
     "xmws541": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/4_WatchS3-S4__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
@@ -315,10 +375,14 @@
       ]
     },
     "xmws5": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/4_WatchS3-S4__tantanbubble.rpk",
-      "versionCode": 5,
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "v2.0.2（versionCode 6）防误触暂停体验修复：\n1. 修复游戏内左侧边缘滑动瞄准时易误弹暂停菜单的问题：绑定 @touchcancel 并在瞄准及离手后 600ms 内自动忽略系统侧滑触发的返回手势。\n2. 调整为 1600ms 内连续两次侧滑才进入暂停的二次确认机制（首次触发会在发射台上方轻提示），点击左上角 || 按钮仍可随时一键暂停。"
+        },
         {
           "version": "2.0.1",
           "content": "【弹弹泡泡 v2.0.1（versionCode: 5）图标清晰度与全系列同步更新】\n\n1. 修复手环 9 Pro / 10 Pro 与手表桌面图标过小问题（方案 A 透明底正圆图标）：\n- 应玩家反馈重绘高清晰透明底正圆图标：手环 9 Pro / 10 Pro / 8 Pro 与手表升级 192×192 清晰正圆，手环 9 / 10 / 11 跑道屏专属优化 100×100 正圆，腕上桌面列表显示更饱满清晰。\n\n2. 延续 v2.0.0 全量玩法与流畅度优化：\n- 防误触退出 ＋ 局内暂停菜单（swipeBack: false + 左上角 || 暂停键）；\n- 自适应帧循环 ＋ 棋盘容器整体平移，瞄准消球更跟手顺滑；\n- 60 道关卡（180 星）含冰晶球、石块球与防卡死保底抽球，首页直入「无尽挑战」模式。\n\n---\n安装包对应机型说明：\n- 1_Band9Pro-10Pro-8Pro__tantanbubble.rpk → 小米手环 9 Pro / 10 Pro / 8 Pro\n- 2_Band9-10-11__tantanbubble.rpk → 小米手环 9 / 10 / 11（跑道屏）\n- 3_RedmiWatch4-5__tantanbubble.rpk → REDMI Watch 4 / 5 / 5 eSIM\n- 4_WatchS3-S4__tantanbubble.rpk → Xiaomi Watch S3 / S4 / S4 eSIM"
