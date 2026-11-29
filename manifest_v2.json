@@ -404,22 +404,5 @@
       ]
     }
   },
-  "ext": {
-    "bundledResources": {
-      "recommended": [
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.cosmicmerge"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.trampoline"
-        },
-        {
-          "type": "resource",
-          "id": "io.github.o_o1112.bandcalc"
-        }
-      ]
-    }
-  }
+  "ext": {}
 }
